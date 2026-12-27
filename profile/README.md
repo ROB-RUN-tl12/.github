@@ -26,24 +26,17 @@ One button below is the whole entry. Extract, press INSERT, play.
 
 ## Contents
 
-- [🔧 What goes wrong first](#-what-goes-wrong-first)
-- [🧭 What the Rob Run cheat is](#-what-the-rob-run-cheat-is)
-- [🎯 Silent aim, aim assist, aimbot](#-silent-aim-aim-assist-aimbot)
-- [🖥️ Requirements](#-requirements)
-- [🚀 How to start](#-how-to-start)
-- [⚙️ Settings and presets](#-settings-and-presets)
-- [👁️ ESP and wallhack](#-esp-and-wallhack)
-- [📏 Distances and cover](#-distances-and-cover)
-- [🔁 Before and after](#-before-and-after)
-- [🧩 Who it suits](#-who-it-suits)
-- [🏷️ Names for the same thing](#-names-for-the-same-thing)
-- [🧱 Script, executor or external](#-script-executor-or-external)
-- [🛡️ Undetected, in plain terms](#-undetected-in-plain-terms)
-- [📶 Performance](#-performance)
-- [⚠️ Mistakes that waste a session](#-mistakes-that-waste-a-session)
-- [🛠️ Troubleshooting](#-troubleshooting)
-- [❓ Questions](#-questions)
-- [📖 Terms](#-terms)
+| | |
+|---|---|
+| [What the Rob Run cheat is](#-what-the-rob-run-cheat-is) | [What goes wrong first](#-what-goes-wrong-first) |
+| [How to start](#-how-to-start) | [Requirements](#-requirements) |
+| [Silent aim, aim assist, aimbot](#-silent-aim-aim-assist-aimbot) | [Settings and presets](#-settings-and-presets) |
+| [ESP and wallhack](#-esp-and-wallhack) | [Distances and cover](#-distances-and-cover) |
+| [Who it suits](#-who-it-suits) | [Names for the same thing](#-names-for-the-same-thing) |
+| [Script, executor or external](#-script-executor-or-external) | [Undetected](#-undetected-in-plain-terms) |
+| [Before and after](#-before-and-after) | [Performance](#-performance) |
+| [Mistakes](#-mistakes-that-waste-a-session) | [Troubleshooting](#-troubleshooting) |
+| [Questions](#-questions) | [Terms](#-terms) |
 
 ## 🔧 What goes wrong first
 
@@ -83,7 +76,7 @@ Rob Run aim exists in three modes, and only two write the shot.
 
 The aimbot and the silent aim write the same vector. The snap is the difference, and the snap is the part people spot when they watch a kill back.
 
-## 🖥️ Requirements
+## 💻 Requirements
 
 | Needs | Why |
 |---|---|
@@ -102,7 +95,7 @@ The aimbot and the silent aim write the same vector. The snap is the difference,
 
 Leaving is the reverse and leaves no trace: END, close the game, delete the folder. Nothing goes into the game directory, nothing into the registry.
 
-## ⚙️ Settings and presets
+## 🧰 Settings and presets
 
 **FOV** — the cone the build may correct inside. Wide corrects everything and looks artificial, narrow hides the effect and looks like a dead toggle. Middle, then down.
 
@@ -118,7 +111,7 @@ Presets worth starting from:
 - 🟡 **standard** — FOV 20, smoothing 1, nearest, prediction at range
 - 🔴 **loud** — FOV 35, smoothing 0, head, prediction on
 
-## 👁️ ESP and wallhack
+## 👀 ESP and wallhack
 
 The ESP reads positions, names and distance and draws them above the game window, so nothing touches the game itself. That is what keeps the overlay stream-safe.
 
@@ -155,7 +148,7 @@ Does not fit if you need a visible pull to trust the toggle, or if you want one 
 
 Each cross on the right is a step a paid build adds before your first shot.
 
-## 🏷️ Names for the same thing
+## 🔖 Names for the same thing
 
 | What you will see | What it means here |
 |---|---|
@@ -176,7 +169,7 @@ A Rob Run script is something pasted into an executor inside the game. A Rob Run
 
 Scripts start faster and die with the executor. An external build outlives a game update that only breaks the console, and it can draw what a console cannot. This is the external kind: no executor, no paste step, nothing inside the process.
 
-## 🛡️ Undetected, in plain terms
+## ✅ Undetected, in plain terms
 
 The anti-cheat sees a reader from outside: one handle, no injected module, no driver, no writes to the game folder.
 
@@ -190,7 +183,7 @@ One handle, one read per tick, an overlay that draws only while ESP is on and so
 
 Cost is flat: the menu parses once and holds its handles, the overlay pass skips when the screen is empty. A stutter on menu open belongs to builds that reload per frame; this is not one. On a weak laptop the overlay is the only real cost, and F1 removes it.
 
-## ⚠️ Mistakes that waste a session
+## ❗ Mistakes that waste a session
 
 **FOV at 90.** Everything corrected, nothing natural, targets behind you pulled in.
 
@@ -202,7 +195,7 @@ Cost is flat: the menu parses once and holds its handles, the overlay pass skips
 
 **A verdict after one lobby.** Two minutes of warm-up is not a test.
 
-## 🛠️ Troubleshooting
+## 🔨 Troubleshooting
 
 | Symptom | Cause | Fix |
 |---|---|---|
