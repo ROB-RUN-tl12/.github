@@ -20,9 +20,6 @@ One button below is the whole entry. Extract, press INSERT, play.
   <sub>Checked on Windows 11 24H2 · 1080p · 165 Hz · RTX 4060</sub>
 </p>
 
-> [!IMPORTANT]
-> The button is the only way in, and this page is the front door of the org — the file sits behind that one link. No key, no account, nothing inside the game process.
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/ROB-RUN-tl12/.github/main/rbnew.webp" width="100%" alt="Free Rob Run silent aim cheat for PC, menu with aim and ESP settings">
 </p>
